@@ -1,0 +1,6 @@
+﻿field_name,data_type,required,allowed_values_or_pattern,description
+application_id,string,true,^APPLICATION-[0-9]{4}$,Unique identifier for a candidate application record
+role,string,true,owner|agent|requester,Applicant or submitter role
+status,string,true,pending|open|closed,Current lifecycle status of the application
+submitted_date,string,true,non-empty string,Submission date label or timestamp for the application
+reviewer_role,string,true,recruiter|viewer,Assigned reviewer role for the application
